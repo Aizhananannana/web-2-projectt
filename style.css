@@ -10,7 +10,7 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #312e81 100%);
+  background: linear-gradient(135deg, #2e4c3f 0%, #41805b 50%, #8fa67a 100%);
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   color: #f8fafc;
   padding: 20px;
@@ -58,8 +58,8 @@ body {
 }
 
 .tab.active {
-  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
-  color: #ffffff;
+  background: linear-gradient(135deg, #f1f1f3 0%, #fafbf9 100%);
+  color: #1e1c1c;
   box-shadow: 0 4px 15px rgba(99, 102, 241, 0.45);
 }
 
@@ -127,8 +127,8 @@ body {
 }
 
 .primary {
-  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
-  color: #ffffff;
+  background: linear-gradient(135deg, #eeeef0 0%, #f7f6f9 100%);
+  color: #2b2929;
   box-shadow: 0 8px 20px rgba(99, 102, 241, 0.35);
 }
 
